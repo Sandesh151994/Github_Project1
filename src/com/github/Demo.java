@@ -4,6 +4,6 @@ public class Demo {
 
 	void disp()
 	{
-		
+		System.out.println("Hello World");
 	}
 }
